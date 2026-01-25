@@ -5,29 +5,31 @@ import './Projects.css';
 const Projects = () => {
   const projects = [
     {
-      title: 'Automated Image Grouping & Search Platform',
+      title: 'AI-Powered Photo Metadata & Search Platform',
       description:
-        'Built an automated image grouping workflow in n8n, integrated Google Drive for image ingestion. Leveraged AI-based metadata extraction (Nano Banana) to analyze images and generate metadata such as user identity, location, date, text within images, facial expressions, and occasions. Implemented a searchable metadata platform using MongoDB, JS to locate images using attributes.',
-      technologies: ['n8n', 'Python', 'MongoDB', 'Google Drive API', 'JavaScript'],
+        'Built a full-stack application with FastAPI backend and React frontend for organization and search. Leveraged OpenAI GPT-4 Vision API to automatically extract comprehensive metadata from images (descriptions, tags, locations, objects, people, colors, weather, scene types). Implemented MongoDB-based search functionality with multi-field text search across metadata attributes, enabling natural language query-based image retrieval.',
+      technologies: ['Python', 'FastAPI', 'React', 'MongoDB', 'OpenAI GPT-4 Vision API'],
       features: [
-        'Automated image grouping workflow',
-        'AI-based metadata extraction',
-        'Google Drive integration',
-        'Searchable metadata platform',
+        'Full-stack application with FastAPI and React',
+        'AI-powered metadata extraction using GPT-4 Vision',
+        'Comprehensive image analysis (descriptions, tags, locations, objects, people, colors, weather, scene types)',
+        'MongoDB-based multi-field text search',
+        'Natural language query-based image retrieval',
       ],
-      github: 'https://github.com/ShivamGupta08127',
+      github: 'https://github.com/shivamGupta08127/photo-grouping',
       demo: '#',
     },
     {
       title: 'E-Commerce Web Application',
       description:
-        'Designed and developed a fully functional e-commerce web application featuring dynamic product listings, shopping cart functionality, and a streamlined checkout flow. Implemented responsive UI components to ensure seamless user experience across different devices.',
+        'Designed and developed a fully functional e-commerce web application featuring dynamic product listings, shopping cart functionality, and a streamlined checkout flow. Implemented responsive UI components to ensure seamless user experience across different devices. Focused on usability and performance optimization, improving page load times and navigation efficiency.',
       technologies: ['HTML', 'CSS', 'JavaScript', 'REST Concepts'],
       features: [
         'Dynamic product listings',
         'Shopping cart functionality',
         'Streamlined checkout flow',
         'Responsive design',
+        'Performance optimization',
       ],
       github: 'https://github.com/ShivamGupta08127',
       demo: '#',
@@ -44,7 +46,7 @@ const Projects = () => {
         'Modern UI/UX',
       ],
       github: 'https://github.com/ShivamGupta08127',
-      demo: '#',
+      demo: 'https://shivam-gupta-3llv.onrender.com',
     },
   ];
 
